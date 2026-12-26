@@ -4,6 +4,8 @@
 
 SillyTavern 原生扩展插件。旨在利用 AI 智能生成、深度润色和管理您的 User Persona（用户人设），支持智能对比编辑与世界书自动联动。
 
+> 本仓库是 ASDK-123 的修改版，新增了左下角扩展魔法棒菜单入口，同时保留原有人设管理面板入口。
+
 ## ✨ 核心功能
 
 *   **AI 智能生成**：根据简单的自然语言描述（或内置 YAML 模版），自动生成结构化、高质量的用户人设。
@@ -20,12 +22,14 @@ SillyTavern 原生扩展插件。旨在利用 AI 智能生成、深度润色和�
 1.  **前置需求**：建议安装并启用 [TavernHelper (JS-Slash-Runner)](https://github.com/n0vi028/JS-Slash-Runner) 插件以获得最佳的世界书操作体验（非强制，但推荐）。
 2.  打开 SillyTavern 的 **Extensions (扩展)** 页面。
 3.  点击 **Install Extension**。
-4.  在 URL 栏输入本仓库地址：`[https://github.com/sisisisilviaxie-star/st-persona-weaver]`
+4.  在 URL 栏输入本仓库地址：`https://github.com/ASDK-123/st-persona-weaver`
 5.  点击 **Save** 并刷新页面。
 
 ## 📖 使用简述
 
-1.  安装后，输入框上方会出现 **魔棒图标** (<i class="fa-solid fa-wand-magic-sparkles"></i>)，点击即可打开面板。
+1.  安装后有两个入口，任选其一：
+    *  **Persona Management（人设管理）→ Current Persona（当前人设）** 名称右侧的魔棒图标；
+    *  左下角 **扩展魔法棒菜单** 中的 **User 人设生成器**。
 2.  **生成**：在编辑页输入您的要求，点击生成。
 3.  **润色**：选中生成结果中的某段文字，点击浮现的“修改”按钮，或直接在下方输入意见进行润色。
 4.  **保存**：点击“保存”将结果存入草稿，或点击“覆盖当前人设”直接应用。
@@ -37,6 +41,8 @@ SillyTavern 原生扩展插件。旨在利用 AI 智能生成、深度润色和�
 
 **Persona Weaver** is a native extension for SillyTavern that uses AI to help create, refine, and manage User Personas, with automatic World Info synchronization.
 
+> This is ASDK-123's modified fork. It adds an entry in the bottom-left Extensions wand menu while keeping the original Persona Management entry.
+
 ### ✨ Features
 
 *   **AI Generation**: Automatically generate detailed, structured User Personas (YAML) based on simple prompts or templates.
@@ -45,7 +51,7 @@ SillyTavern 原生扩展插件。旨在利用 AI 智能生成、深度润色和�
     *   **Smart Contrast**: Visually compare the original vs. refined text side-by-side, allowing you to selectively apply changes or edit directly.
 *   **Drafts System**: Auto-save your generation history to the Drafts tab. Never lose an idea again.
 *   **World Info Sync**: Automatically detects bound World Info books and allows one-click saving of your persona as an entry.
-*   **Independent API**: Supports configuring a separate API (e.g., OpenAI, DeepSeek) for generation tasks, keeping your main chat context free.
+*   **Independent API**: Supports configuring a separate API (e.g. OpenAI, DeepSeek) for generation tasks, keeping your main chat context free.
 *   **Mobile Friendly**: Optimized UI for touch screens and mobile devices.
 
 ### 📦 Installation
@@ -53,8 +59,17 @@ SillyTavern 原生扩展插件。旨在利用 AI 智能生成、深度润色和�
 1.  **Prerequisite**: [TavernHelper (JS-Slash-Runner)](https://github.com/n0vi028/JS-Slash-Runner) is recommended for full World Info features.
 2.  Open **Extensions** in SillyTavern.
 3.  Click **Install Extension**.
-4.  Paste the repo URL: `https://github.com/sisisisilviaxie-star/st-persona-weaver`
+4.  Paste the repo URL: `https://github.com/ASDK-123/st-persona-weaver`
 5.  Click **Save** and reload.
+
+### Usage
+
+1. After installation, use either entry:
+    * The wand icon next to the persona name in **Persona Management → Current Persona**; or
+    * **User 人设生成器** in the bottom-left **Extensions wand menu**.
+2. Enter your requirements and click Generate.
+3. Select text and use the floating edit button, or enter refinement instructions below.
+4. Save to drafts or overwrite the current persona.
 
 ## 📄 License
 
